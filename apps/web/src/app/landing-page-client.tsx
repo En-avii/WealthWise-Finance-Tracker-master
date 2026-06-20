@@ -1030,17 +1030,17 @@ export default function LandingPage() {
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li>
                   <a
-                    href="https://sonnguyenhoang.com"
+                    href=" https://abhixhek.vercel.app"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="underline decoration-muted-foreground/40 underline-offset-2 transition-colors hover:text-foreground hover:decoration-foreground"
                   >
-                    sonnguyenhoang.com
+                    abhixhek.vercel.app
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://github.com/hoangsonww"
+                    href="https://github.com/En-avii"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="underline decoration-muted-foreground/40 underline-offset-2 transition-colors hover:text-foreground hover:decoration-foreground"
@@ -1049,7 +1049,7 @@ export default function LandingPage() {
                   </a>
                 </li>
                 <li>
-                  <span className="transition-colors">hoangson091104@gmail.com</span>
+                  <span className="transition-colors">27abhiyadav@iiitmanipur.ac.in</span>
                 </li>
               </ul>
             </div>
